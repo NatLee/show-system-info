@@ -1,4 +1,4 @@
-"""Run the examples from README.md and every documented command line option."""
+"""Run the examples from README.md and docs/python-api.md, and every documented command line option."""
 import sys
 
 import pytest
@@ -6,7 +6,7 @@ import pytest
 from showsys import ShowSys
 from showsys.cli import main
 
-# Keys shown in the README's `print(sysinfo.cpu_info())` example.
+# Keys shown in docs/python-api.md's `print(sysinfo.cpu_info())` example.
 README_CPU_KEYS = {
     'Physical cores',
     'Total cores',
@@ -17,7 +17,7 @@ README_CPU_KEYS = {
     'Total CPU Usage',
 }
 
-# Methods listed in the README's "As a Library" section.
+# Methods listed in docs/python-api.md, "Display strings: ShowSys".
 README_METHODS = [
     'system_information',
     'boot_time',
